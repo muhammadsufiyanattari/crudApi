@@ -1,0 +1,12 @@
+{
+  "name": "posts-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.cjs",
+    "dev": "node --watch index.cjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

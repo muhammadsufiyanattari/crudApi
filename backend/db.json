@@ -1,0 +1,15 @@
+{
+  "posts": [
+    {
+      "post_title": "Knowledge",
+      "post_author": "nni",
+      "post_content": "the knowledge is light ",
+      "post_status": "PUBLISH",
+      "post_date": "22/12/2026",
+      "post_tags": "default",
+      "post_category_id": 259,
+      "id": 5
+    }
+  ],
+  "lastId": 5
+}
