@@ -14,15 +14,7 @@ const getPosts = () => {
     .get(POST_API_ENDPOINTS.GET_POST)
     .then((response) => response.data);
 };
-// const createPost = (payload) => {
-//   return fetch(POST_API_ENDPOINTS.CREATE_POST, {
-//     method: "POST",
-//     heders: {
-//       "Content-Type": "application/json",
-//     },
-//     body: JSON.stringify,
-//   }).then((response) => response.data);
-// };
+
 
 const createPost = (payload) => {
   return axios
